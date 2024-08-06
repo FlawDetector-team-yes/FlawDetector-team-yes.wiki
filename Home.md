@@ -170,7 +170,7 @@ git commit -m "FEAT: 회원가입 기능 추가
 </details>
 
 <details>
-<summary><h3>4️⃣&nbsp;git git PR</h3></summary>
+<summary><h3>5️⃣&nbsp;git git PR</h3></summary>
 
 ![image](https://github.com/user-attachments/assets/57dca192-2e02-4c8c-9a77-2e4fe1b1a94e)
 </details>
