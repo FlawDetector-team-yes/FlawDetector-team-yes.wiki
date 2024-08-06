@@ -157,3 +157,19 @@ git commit -m "FEAT: 회원가입 기능 추가
 
 ![image](https://github.com/user-attachments/assets/f15027cd-49f0-4017-b19e-5cff42d65ce1)
 </details>
+
+<details>
+<summary><h3>4️⃣&nbsp;git issue</h3></summary>
+
+- 담당자(Assignees)를 명시 할 것
+- Task list 기능을 적극 활용할 것
+- 기능에 관련된 Issue라면 Github Project와 PR과 연동하여 진행상황을 공유할 것
+
+![image](https://github.com/user-attachments/assets/9199a10b-06d9-45e5-8173-9ea6c5df3678)
+</details>
+
+<details>
+<summary><h3>4️⃣&nbsp;git git PR</h3></summary>
+
+![image](https://github.com/user-attachments/assets/57dca192-2e02-4c8c-9a77-2e4fe1b1a94e)
+</details>
