@@ -114,7 +114,6 @@ git commit -m "FEAT: 회원가입 기능 추가
 </aside>
 </details>
 </details>
-
 <details>
 <summary><h3>2️⃣&nbsp;cord</h3></summary>
 
