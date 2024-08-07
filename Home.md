@@ -4,7 +4,8 @@
 
 <h2>🗂기술스택</h2>
 
-![image](https://github.com/user-attachments/assets/8364f34d-5260-40da-8ac7-aa9485887ed0)
+<img width="756" alt="개발 스택" src="https://github.com/user-attachments/assets/fb1f9283-8e60-4bb5-9f5f-6b1086a9d2c1">
+
 
 
 <h2>🗣컨벤션</h2>
