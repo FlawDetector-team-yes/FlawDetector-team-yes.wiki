@@ -2,12 +2,6 @@
 ![ezgif com-animated-gif-maker](https://github.com/user-attachments/assets/6de35cad-e7dd-45e0-9f16-bd6713152d1d)
 
 
-<h2>🗂기술스택</h2>
-
-<img width="756" alt="개발 스택" src="https://github.com/user-attachments/assets/fb1f9283-8e60-4bb5-9f5f-6b1086a9d2c1">
-
-
-
 <h2>🗣컨벤션</h2>
 <details>
 <summary><h3>1️⃣&nbsp;git</h3></summary>
