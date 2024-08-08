@@ -24,10 +24,75 @@
   <li>t</li>
 </ul>
 
+
+
 <h2>회고록</h2>
-<ul>
-  <li>1주차 회고록</li>
-  <li>2주차 회고록</li>
-  <li>3주차 회고록</li>
-  <li>4주차 회고록</li>
-</ul>
+<details>
+  <summary>1주차 회고록</summary>
+  <ul>
+    <li>l</li>
+    <li>i</li>
+    <li>s</li>
+    <li>t</li>
+  </ul>
+</details>
+
+<details>
+  <summary>2주차 회고록</summary>
+  <ul>
+    <li>l</li>
+    <li>i</li>
+    <li>s</li>
+    <li>t</li>
+  </ul>
+</details>
+
+<details>
+  <summary>3주차 회고록</summary>
+  <ul>
+    <li>l</li>
+    <li>i</li>
+    <li>s</li>
+    <li>t</li>
+  </ul>
+</details>
+
+<details>
+  <summary>4주차 회고록</summary>
+  <ul>
+    <li>l</li>
+    <li>i</li>
+    <li>s</li>
+    <li>t</li>
+  </ul>
+</details>
+
+<details>
+  <summary>5주차 회고록</summary>
+  <ul>
+    <li>l</li>
+    <li>i</li>
+    <li>s</li>
+    <li>t</li>
+  </ul>
+</details>
+
+<details>
+  <summary>6주차 회고록</summary>
+  <ul>
+    <li>l</li>
+    <li>i</li>
+    <li>s</li>
+    <li>t</li>
+  </ul>
+</details>
+
+<details>
+  <summary>7주차 회고록</summary>
+  <ul>
+    <li>l</li>
+    <li>i</li>
+    <li>s</li>
+    <li>t</li>
+  </ul>
+</details>
