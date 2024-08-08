@@ -2,8 +2,8 @@
 
 <h2>프로젝트 소개</h2>
 <ul>
-  <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki">📕 프로젝트설명</a></li>
-  <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D#%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D">🗂 기술스택</a></li>
+  <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki">📕&nbsp프로젝트설명</a></li>
+  <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D#%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D">🗂&nbsp기술스택</a></li>
   <li>s</li>
   <li>t</li>
 </ul>
