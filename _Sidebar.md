@@ -4,7 +4,7 @@
 <ul>
   <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki">📕&nbsp;프로젝트설명</a></li>
   <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D#%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D">🗂&nbsp;기술스택</a></li>
-  <li>s</li>
+  <li></a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98">📌&nbsp;컨벤션</a></li>
   <li>t</li>
 </ul>
 
