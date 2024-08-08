@@ -35,3 +35,12 @@
 ### 배포 URL
 - URL : 
 
+<br />
+
+# 팀원 소개
+|<img src="https://avatars.githubusercontent.com/u/120008573?v=4" width="150" height="150"/>|<img src="https://avatars.githubusercontent.com/u/87141845?v=4" width="150" height="150"/>|<img src="https://avatars.githubusercontent.com/u/99410440?v=4" width="150" height="150"/>|<img src="https://avatars.githubusercontent.com/u/103150252?v=4" width="150" height="150"/>|
+|:-:|:-:|:-:|:-:|
+|윤준영|오하늘|이도연|최민혁|
+|jun Y<br/>[@mjhn010](https://github.com/mjhn010)|HaNeul<br/>[@OH-Neuri](https://github.com/OH-Neuri)|Doyeon Lee<br/>[@leedo97y](https://github.com/leedo97y)|MinHyeok<br/>[@ChoiMHMH](https://github.com/ChoiMHMH)|
+
+<br />
