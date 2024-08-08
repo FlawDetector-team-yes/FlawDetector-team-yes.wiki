@@ -37,7 +37,7 @@
 <details>
   <summary>1주차 회고록</summary>
   <ul>
-    <li>l</li>
+    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%9D%B4%EB%8F%84%EC%97%B0-(WEEK-1-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">이도연(WEEK 1 개인 회고록)</a></li>
     <li>i</li>
     <li>s</li>
     <li>t</li>
