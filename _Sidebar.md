@@ -38,68 +38,68 @@
   <summary>1주차 회고록</summary>
   <ul>
     <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%9D%B4%EB%8F%84%EC%97%B0-(WEEK-1-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">이도연(WEEK 1 개인 회고록)</a></li>
-    <li>i</li>
-    <li>s</li>
-    <li>t</li>
+    <li><a href="">오하늘(WEEK 1 개인 회고록)</a></li>
+    <li><a href="">윤준영(WEEK 1 개인 회고록)</a></li>
+    <li><a href="">최민혁(WEEK 1 개인 회고록)</a></li>
   </ul>
 </details>
 
 <details>
   <summary>2주차 회고록</summary>
   <ul>
-    <li>l</li>
-    <li>i</li>
-    <li>s</li>
-    <li>t</li>
+    <li><a href="">이도연(WEEK 1 개인 회고록)</a></li>
+    <li><a href="">오하늘(WEEK 1 개인 회고록)</a></li>
+    <li><a href="">윤준영(WEEK 1 개인 회고록)</a></li>
+    <li><a href="">최민혁(WEEK 1 개인 회고록)</a></li>
   </ul>
 </details>
 
 <details>
   <summary>3주차 회고록</summary>
   <ul>
-    <li>l</li>
-    <li>i</li>
-    <li>s</li>
-    <li>t</li>
+    <li><a href="">이도연(WEEK 1 개인 회고록)</a></li>
+    <li><a href="">오하늘(WEEK 1 개인 회고록)</a></li>
+    <li><a href="">윤준영(WEEK 1 개인 회고록)</a></li>
+    <li><a href="">최민혁(WEEK 1 개인 회고록)</a></li>
   </ul>
 </details>
 
 <details>
   <summary>4주차 회고록</summary>
   <ul>
-    <li>l</li>
-    <li>i</li>
-    <li>s</li>
-    <li>t</li>
+    <li><a href="">이도연(WEEK 1 개인 회고록)</a></li>
+    <li><a href="">오하늘(WEEK 1 개인 회고록)</a></li>
+    <li><a href="">윤준영(WEEK 1 개인 회고록)</a></li>
+    <li><a href="">최민혁(WEEK 1 개인 회고록)</a></li>
   </ul>
 </details>
 
 <details>
   <summary>5주차 회고록</summary>
   <ul>
-    <li>l</li>
-    <li>i</li>
-    <li>s</li>
-    <li>t</li>
+    <li><a href="">이도연(WEEK 1 개인 회고록)</a></li>
+    <li><a href="">오하늘(WEEK 1 개인 회고록)</a></li>
+    <li><a href="">윤준영(WEEK 1 개인 회고록)</a></li>
+    <li><a href="">최민혁(WEEK 1 개인 회고록)</a></li>
   </ul>
 </details>
 
 <details>
   <summary>6주차 회고록</summary>
   <ul>
-    <li>l</li>
-    <li>i</li>
-    <li>s</li>
-    <li>t</li>
+    <li><a href="">이도연(WEEK 1 개인 회고록)</a></li>
+    <li><a href="">오하늘(WEEK 1 개인 회고록)</a></li>
+    <li><a href="">윤준영(WEEK 1 개인 회고록)</a></li>
+    <li><a href="">최민혁(WEEK 1 개인 회고록)</a></li>
   </ul>
 </details>
 
 <details>
   <summary>7주차 회고록</summary>
   <ul>
-    <li>l</li>
-    <li>i</li>
-    <li>s</li>
-    <li>t</li>
+    <li><a href="">이도연(WEEK 1 개인 회고록)</a></li>
+    <li><a href="">오하늘(WEEK 1 개인 회고록)</a></li>
+    <li><a href="">윤준영(WEEK 1 개인 회고록)</a></li>
+    <li><a href="">최민혁(WEEK 1 개인 회고록)</a></li>
   </ul>
 </details>
