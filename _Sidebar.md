@@ -47,59 +47,59 @@
 <details>
   <summary>2주차 회고록</summary>
   <ul>
-    <li><a href="">이도연(WEEK 1 개인 회고록)</a></li>
-    <li><a href="">오하늘(WEEK 1 개인 회고록)</a></li>
-    <li><a href="">윤준영(WEEK 1 개인 회고록)</a></li>
-    <li><a href="">최민혁(WEEK 1 개인 회고록)</a></li>
+    <li><a href="">이도연(WEEK 2 개인 회고록)</a></li>
+    <li><a href="">오하늘(WEEK 2 개인 회고록)</a></li>
+    <li><a href="">윤준영(WEEK 2 개인 회고록)</a></li>
+    <li><a href="">최민혁(WEEK 2 개인 회고록)</a></li>
   </ul>
 </details>
 
 <details>
   <summary>3주차 회고록</summary>
   <ul>
-    <li><a href="">이도연(WEEK 1 개인 회고록)</a></li>
-    <li><a href="">오하늘(WEEK 1 개인 회고록)</a></li>
-    <li><a href="">윤준영(WEEK 1 개인 회고록)</a></li>
-    <li><a href="">최민혁(WEEK 1 개인 회고록)</a></li>
+    <li><a href="">이도연(WEEK 3 개인 회고록)</a></li>
+    <li><a href="">오하늘(WEEK 3 개인 회고록)</a></li>
+    <li><a href="">윤준영(WEEK 3 개인 회고록)</a></li>
+    <li><a href="">최민혁(WEEK 3 개인 회고록)</a></li>
   </ul>
 </details>
 
 <details>
   <summary>4주차 회고록</summary>
   <ul>
-    <li><a href="">이도연(WEEK 1 개인 회고록)</a></li>
-    <li><a href="">오하늘(WEEK 1 개인 회고록)</a></li>
-    <li><a href="">윤준영(WEEK 1 개인 회고록)</a></li>
-    <li><a href="">최민혁(WEEK 1 개인 회고록)</a></li>
+    <li><a href="">이도연(WEEK 4 개인 회고록)</a></li>
+    <li><a href="">오하늘(WEEK 4 개인 회고록)</a></li>
+    <li><a href="">윤준영(WEEK 4 개인 회고록)</a></li>
+    <li><a href="">최민혁(WEEK 4 개인 회고록)</a></li>
   </ul>
 </details>
 
 <details>
   <summary>5주차 회고록</summary>
   <ul>
-    <li><a href="">이도연(WEEK 1 개인 회고록)</a></li>
-    <li><a href="">오하늘(WEEK 1 개인 회고록)</a></li>
-    <li><a href="">윤준영(WEEK 1 개인 회고록)</a></li>
-    <li><a href="">최민혁(WEEK 1 개인 회고록)</a></li>
+    <li><a href="">이도연(WEEK 5 개인 회고록)</a></li>
+    <li><a href="">오하늘(WEEK 5 개인 회고록)</a></li>
+    <li><a href="">윤준영(WEEK 5 개인 회고록)</a></li>
+    <li><a href="">최민혁(WEEK 5 개인 회고록)</a></li>
   </ul>
 </details>
 
 <details>
   <summary>6주차 회고록</summary>
   <ul>
-    <li><a href="">이도연(WEEK 1 개인 회고록)</a></li>
-    <li><a href="">오하늘(WEEK 1 개인 회고록)</a></li>
-    <li><a href="">윤준영(WEEK 1 개인 회고록)</a></li>
-    <li><a href="">최민혁(WEEK 1 개인 회고록)</a></li>
+    <li><a href="">이도연(WEEK 6 개인 회고록)</a></li>
+    <li><a href="">오하늘(WEEK 6 개인 회고록)</a></li>
+    <li><a href="">윤준영(WEEK 6 개인 회고록)</a></li>
+    <li><a href="">최민혁(WEEK 6 개인 회고록)</a></li>
   </ul>
 </details>
 
 <details>
   <summary>7주차 회고록</summary>
   <ul>
-    <li><a href="">이도연(WEEK 1 개인 회고록)</a></li>
-    <li><a href="">오하늘(WEEK 1 개인 회고록)</a></li>
-    <li><a href="">윤준영(WEEK 1 개인 회고록)</a></li>
-    <li><a href="">최민혁(WEEK 1 개인 회고록)</a></li>
+    <li><a href="">이도연(WEEK 7 개인 회고록)</a></li>
+    <li><a href="">오하늘(WEEK 7 개인 회고록)</a></li>
+    <li><a href="">윤준영(WEEK 7 개인 회고록)</a></li>
+    <li><a href="">최민혁(WEEK 7 개인 회고록)</a></li>
   </ul>
 </details>
