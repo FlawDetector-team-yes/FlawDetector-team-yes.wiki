@@ -22,7 +22,7 @@
 <summary>📋&nbsp;week&nbsp;회의</summary>
 <ul>
 <li><a href = "https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D">📋&nbsp;1&nbsp;Week&nbsp;회의록</a></li>
-  <li><a href = "https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D">📋&nbsp;2&nbsp;Week&nbsp;회의록</a></li>
+  <li><a href = "https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D">📋&nbsp;2&nbsp;Week&nbsp;회의록</a></li>
   <li><a href = "https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D">📋&nbsp;3&nbsp;Week&nbsp;회의록</a></li>
   <li><a href = "https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D">📋&nbsp;4&nbsp;Week&nbsp;회의록</a></li>
 <li><a href = "https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D">📋&nbsp;5&nbsp;Week&nbsp;회의록</a></li>
