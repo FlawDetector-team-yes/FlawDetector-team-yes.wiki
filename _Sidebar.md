@@ -1,2 +1,2 @@
-<h1><a href="Home.md">FlawDetector_Yes</a></h1>
+<h1>[FlawDetector_Yes](https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki)</h1>
 
