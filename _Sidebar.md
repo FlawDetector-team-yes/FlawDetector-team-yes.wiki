@@ -18,7 +18,7 @@
 
 <h2>회의록</h2>
 <ul>
-  <li><a href = "https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D">📋&nbsp;1&nbsp;Week회의록</a></li>
+  <li><a href = "https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D">📋&nbsp;1&nbsp;Week&nbsp;회의록</a></li>
   <li>i</li>
   <li>s</li>
   <li>t</li>
