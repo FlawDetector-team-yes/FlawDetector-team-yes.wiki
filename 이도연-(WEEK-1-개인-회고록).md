@@ -1,5 +1,3 @@
-# 이도연 (WEEK 1 개인 회고록)
-
 <details>
  <summary>
   <h2>
