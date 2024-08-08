@@ -2,7 +2,7 @@
 
 <h2>프로젝트 소개</h2>
 <ul>
-  <li>l</li>
+  <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki">Home</a></li>
   <li>i</li>
   <li>s</li>
   <li>t</li>
