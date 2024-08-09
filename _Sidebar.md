@@ -43,59 +43,59 @@
 <details>
   <summary>2주차 회고록</summary>
   <ul>
-    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%9D%B4%EB%8F%84%EC%97%B0-(WEEK-2-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">이도연(WEEK 2 개인 회고록)</a></li>
-    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%98%A4%ED%95%98%EB%8A%98-(WEEK-2-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">오하늘(WEEK 2 개인 회고록)</a></li>
-    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%9C%A4%EC%A4%80%EC%98%81-(WEEK-2-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">윤준영(WEEK 2 개인 회고록)</a></li>
-    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%B5%9C%EB%AF%BC%ED%98%81-(WEEK-2-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">최민혁(WEEK 2 개인 회고록)</a></li>
+    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%9D%B4%EB%8F%84%EC%97%B0-(WEEK-2-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">🐱&nbsp;이도연(WEEK 2 개인 회고록)</a></li>
+    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%98%A4%ED%95%98%EB%8A%98-(WEEK-2-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">🐰&nbsp;오하늘(WEEK 2 개인 회고록)</a></li>
+    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%9C%A4%EC%A4%80%EC%98%81-(WEEK-2-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">🐶&nbsp;윤준영(WEEK 2 개인 회고록)</a></li>
+    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%B5%9C%EB%AF%BC%ED%98%81-(WEEK-2-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">🐹&nbsp;최민혁(WEEK 2 개인 회고록)</a></li>
   </ul>
 </details>
 
 <details>
   <summary>3주차 회고록</summary>
   <ul>
-    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%9D%B4%EB%8F%84%EC%97%B0-(WEEK-3-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">이도연(WEEK 3 개인 회고록)</a></li>
-    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%98%A4%ED%95%98%EB%8A%98-(WEEK-3-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">오하늘(WEEK 3 개인 회고록)</a></li>
-    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%9C%A4%EC%A4%80%EC%98%81-(WEEK-3-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">윤준영(WEEK 3 개인 회고록)</a></li>
-    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%B5%9C%EB%AF%BC%ED%98%81-(WEEK-3-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">최민혁(WEEK 3 개인 회고록)</a></li>
+    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%9D%B4%EB%8F%84%EC%97%B0-(WEEK-3-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">🐱&nbsp;이도연(WEEK 3 개인 회고록)</a></li>
+    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%98%A4%ED%95%98%EB%8A%98-(WEEK-3-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">🐰&nbsp;오하늘(WEEK 3 개인 회고록)</a></li>
+    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%9C%A4%EC%A4%80%EC%98%81-(WEEK-3-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">🐶&nbsp;윤준영(WEEK 3 개인 회고록)</a></li>
+    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%B5%9C%EB%AF%BC%ED%98%81-(WEEK-3-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">🐹&nbsp;최민혁(WEEK 3 개인 회고록)</a></li>
   </ul>
 </details>
 
 <details>
   <summary>4주차 회고록</summary>
   <ul>
-    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%9D%B4%EB%8F%84%EC%97%B0-(WEEK-4-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">이도연(WEEK 4 개인 회고록)</a></li>
-    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%98%A4%ED%95%98%EB%8A%98-(WEEK-4-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">오하늘(WEEK 4 개인 회고록)</a></li>
-    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%9C%A4%EC%A4%80%EC%98%81-(WEEK-4-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">윤준영(WEEK 4 개인 회고록)</a></li>
-    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%B5%9C%EB%AF%BC%ED%98%81-(WEEK-4-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">최민혁(WEEK 4 개인 회고록)</a></li>
+    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%9D%B4%EB%8F%84%EC%97%B0-(WEEK-4-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">🐱&nbsp;이도연(WEEK 4 개인 회고록)</a></li>
+    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%98%A4%ED%95%98%EB%8A%98-(WEEK-4-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">🐰&nbsp;오하늘(WEEK 4 개인 회고록)</a></li>
+    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%9C%A4%EC%A4%80%EC%98%81-(WEEK-4-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">🐶&nbsp;윤준영(WEEK 4 개인 회고록)</a></li>
+    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%B5%9C%EB%AF%BC%ED%98%81-(WEEK-4-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">🐹&nbsp;최민혁(WEEK 4 개인 회고록)</a></li>
   </ul>
 </details>
 
 <details>
   <summary>5주차 회고록</summary>
   <ul>
-    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%9D%B4%EB%8F%84%EC%97%B0-(WEEK-5-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">이도연(WEEK 5 개인 회고록)</a></li>
-    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%98%A4%ED%95%98%EB%8A%98-(WEEK-5-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">오하늘(WEEK 5 개인 회고록)</a></li>
-    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%9C%A4%EC%A4%80%EC%98%81-(WEEK-5-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">윤준영(WEEK 5 개인 회고록)</a></li>
-    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%B5%9C%EB%AF%BC%ED%98%81-(WEEK-5-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">최민혁(WEEK 5 개인 회고록)</a></li>
+    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%9D%B4%EB%8F%84%EC%97%B0-(WEEK-5-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">🐱&nbsp;이도연(WEEK 5 개인 회고록)</a></li>
+    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%98%A4%ED%95%98%EB%8A%98-(WEEK-5-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">🐰&nbsp;오하늘(WEEK 5 개인 회고록)</a></li>
+    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%9C%A4%EC%A4%80%EC%98%81-(WEEK-5-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">🐶&nbsp;윤준영(WEEK 5 개인 회고록)</a></li>
+    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%B5%9C%EB%AF%BC%ED%98%81-(WEEK-5-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">🐹&nbsp;최민혁(WEEK 5 개인 회고록)</a></li>
   </ul>
 </details>
 
 <details>
   <summary>6주차 회고록</summary>
   <ul>
-    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%9D%B4%EB%8F%84%EC%97%B0-(WEEK-6-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">이도연(WEEK 6 개인 회고록)</a></li>
-    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%98%A4%ED%95%98%EB%8A%98-(WEEK-6-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">오하늘(WEEK 6 개인 회고록)</a></li>
-    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%9C%A4%EC%A4%80%EC%98%81-(WEEK-6-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">윤준영(WEEK 6 개인 회고록)</a></li>
-    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%B5%9C%EB%AF%BC%ED%98%81-(WEEK-6-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">최민혁(WEEK 6 개인 회고록)</a></li>
+    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%9D%B4%EB%8F%84%EC%97%B0-(WEEK-6-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">🐱&nbsp;이도연(WEEK 6 개인 회고록)</a></li>
+    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%98%A4%ED%95%98%EB%8A%98-(WEEK-6-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">🐰&nbsp;오하늘(WEEK 6 개인 회고록)</a></li>
+    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%9C%A4%EC%A4%80%EC%98%81-(WEEK-6-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">🐶&nbsp;윤준영(WEEK 6 개인 회고록)</a></li>
+    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%B5%9C%EB%AF%BC%ED%98%81-(WEEK-6-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">🐹&nbsp;최민혁(WEEK 6 개인 회고록)</a></li>
   </ul>
 </details>
 
 <details>
   <summary>7주차 회고록</summary>
   <ul>
-    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%9D%B4%EB%8F%84%EC%97%B0-(WEEK-7-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">이도연(WEEK 7 개인 회고록)</a></li>
-    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%98%A4%ED%95%98%EB%8A%98-(WEEK-7-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">오하늘(WEEK 7 개인 회고록)</a></li>
-    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%9C%A4%EC%A4%80%EC%98%81-(WEEK-7-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">윤준영(WEEK 7 개인 회고록)</a></li>
-    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%B5%9C%EB%AF%BC%ED%98%81-(WEEK-7-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">최민혁(WEEK 7 개인 회고록)</a></li>
+    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%9D%B4%EB%8F%84%EC%97%B0-(WEEK-7-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">🐱&nbsp;이도연(WEEK 7 개인 회고록)</a></li>
+    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%98%A4%ED%95%98%EB%8A%98-(WEEK-7-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">🐰&nbsp;오하늘(WEEK 7 개인 회고록)</a></li>
+    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%9C%A4%EC%A4%80%EC%98%81-(WEEK-7-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">🐶&nbsp;윤준영(WEEK 7 개인 회고록)</a></li>
+    <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%B5%9C%EB%AF%BC%ED%98%81-(WEEK-7-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)">🐹&nbsp;최민혁(WEEK 7 개인 회고록)</a></li>
   </ul>
 </details>
