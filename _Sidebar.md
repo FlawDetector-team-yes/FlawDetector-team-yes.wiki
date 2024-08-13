@@ -10,7 +10,7 @@
 <h2>📁 문서</h2>
 <ul>
   <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/UML-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8">📈&nbsp;ERD</a></li>
-  <li>t</li>
+  <li><a href="https://github.com/FlawDetector-team-yes/FlawDetector-team-yes/wiki/%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%EC%A1%B0%EB%8F%84">🎨&nbsp;시스템 구조도</a></li></li>
 </ul>
 
 <h2>회의록</h2>
