@@ -134,6 +134,6 @@
 
 ### Try (시도)
 
-- none
+- firebase 개인 레포에서 연습 및 적용
 
 </details>
