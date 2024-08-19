@@ -7,18 +7,31 @@
 
 ### KEEP (유지)
 **좋았던 점**, **배운 점, 성공적으로 수행한 것**, **긍정적인 경험**을 기록해요.
-- 디자이너와 협업 방식
-- 사소한 것이라도 개발로 구현하도록 노력 → 긍정적인 사용자 피드백
+- none
 
 
 ### Problem (문제)
 프로젝트 동안 발생한 **문제나 어려움**, **부족했던 점**을 기록해요.
-- 기획팀에서 공유가 늦었다 → 일정 딜레이 발생
-- 마지막 프로모션 비용이 너무 많이 발생했다.
+- none
 
 ### Try (시도)
-- 사용자가 더 잘 이해할 수 있도록 직관적으로 기획하기
-- 타 부서와 협업 시에 일정 공유 업데이트 더 주기적으로 진행하기
+- Llama3 API login 테스트
+   - ![image](https://github.com/user-attachments/assets/8b8fbe09-0749-436a-8087-423db6986d9d)
+
+- Llama3 API generate 테스트
+   - login에서 응답 받은 token으로 해당 API 요청
+   - 분석 결과를 한국어로 번역해 달라고 요청해도 계속 영어로 알려주는데, 가끔은 한국어로 정리해서 응답할 때도 있음. 최적의 응답 결과를 받기 위해선 질문을 잘 연구해서 찾아봐야 할 것 같음
+   - ![image](https://github.com/user-attachments/assets/2edff392-490b-4554-a860-69c08534f721)
+
+- JWT 토큰 유효기간 확인
+   - 발급 받은 시간으로부터 15분 정도까지 유효한 것으로 나타남
+   - 15분 뒤에 요청하면 401 응답받음
+       - 이 부분은 제가 토큰 재발급 인터셉터 설정하겠습니다.
+   - JWT 변환기 URL : [https://jwt.io/](https://jwt.io/)
+   - ![image](https://github.com/user-attachments/assets/f69af96d-fbbc-4348-baa9-31fec3e44dfc)
+
+
+ 
 </details>
 
 <details>
