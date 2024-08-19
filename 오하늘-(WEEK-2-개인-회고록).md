@@ -130,6 +130,9 @@
    - 코드 검사 결과 페이지 선택한 코드 섹션 퍼블리싱
    - 코드 검사 결과 페이지 분석된 결과 섹션 퍼블리싱
 - 코드 검사 페이지 컴포넌트 및 Props 주석 추가
+- ChatGPT로 컴포넌트 JSDoc 주석 추가 명령하기
+   - 매우 만족스럽게 주석을 달아줘서 자주 사용할 예정
+   - ![image](https://github.com/user-attachments/assets/1d0f67d1-f110-469f-9168-106cda9dfaac)
 
 
 ### Problem (문제)
