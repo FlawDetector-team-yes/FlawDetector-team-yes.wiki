@@ -7,18 +7,35 @@
 
 ### KEEP (유지)
 **좋았던 점**, **배운 점, 성공적으로 수행한 것**, **긍정적인 경험**을 기록해요.
-- 디자이너와 협업 방식
-- 사소한 것이라도 개발로 구현하도록 노력 → 긍정적인 사용자 피드백
+- 검사 페이지 관련해서 회의를 진행함.
+  - 모달창을 어떻게 사용할 것인지? (모달창 사용의 범위)
+    - 모달창에서는 상세한 progress 확인 / file menu에서는 아이콘으로 진행도 확인
+      1. 모달창 닫기 눌렀을 경우 검사는 계속 진행된다고 안내
+      2. 오른쪽 아래 버튼을 누를 경우 모달창 다시 띄우기 (analyzingFiles에 size 추가)
+  - 뒤로가기 했을 경우 진행도 및 repo 정보가 유지되도록 로직을 어떻게 작성하면 좋을지?
+    - analyzingFiles에 repo 정보 함께 보내기
+- llm api 팀 코드에 합치기
+- web worker 코드 합치기
 
 
 ### Problem (문제)
 프로젝트 동안 발생한 **문제나 어려움**, **부족했던 점**을 기록해요.
-- 기획팀에서 공유가 늦었다 → 일정 딜레이 발생
-- 마지막 프로모션 비용이 너무 많이 발생했다.
+- api 내에서 req.body로 받아오는 content가 readableStream으로 들어와 모든 result가 똑같이 적용되는 에러가 발생했다.
+  
+  > ![readableStream 문제 발생](https://github.com/user-attachments/assets/af5a8409-aa09-468e-9c04-18710728a466)
+  - 이를 해결하기 위해 아래를 참고하여 코드를 수정하였음.
+
+    > ![readableStream 문제 해결 방법 1](https://github.com/user-attachments/assets/2055dc60-518d-43f1-b98d-e90bb940de17)
+    
+    > <img width="300" alt="readableStream 해결 방법 2" src="https://github.com/user-attachments/assets/46387b59-1ed7-40b4-91a1-eb6e4ee5545e">
+    
+  - 아래와 같이 코드를 수정하여 해결함.
+
+    > ![readableStream 해결 방법 3](https://github.com/user-attachments/assets/33fd6106-794a-42a1-82f1-1d3637d7087a)
+
 
 ### Try (시도)
-- 사용자가 더 잘 이해할 수 있도록 직관적으로 기획하기
-- 타 부서와 협업 시에 일정 공유 업데이트 더 주기적으로 진행하기
+- 모달에 progress bar 연결하기
 </details>
 
 <details>
@@ -30,8 +47,13 @@
 
 ### KEEP (유지)
 **좋았던 점**, **배운 점, 성공적으로 수행한 것**, **긍정적인 경험**을 기록해요.
-- 디자이너와 협업 방식
-- 사소한 것이라도 개발로 구현하도록 노력 → 긍정적인 사용자 피드백
+- 검사 진행도 모달에 web worker 코드 연결
+- progress bar 반영 및 검사 진행도 모달 디자인 수정
+- analyzeFiles 스키마 수정, resultData 스키마 수정
+- 모달 제어를 위해 오른쪽 아래 보라색 버튼 만들고 모달 로직 연결
+  - 보라색 버튼에 rotate 애니메이션 추가
+  - AnalyzeWrapper에 `analyzeFiles.length !== 0 && [보라색 버튼]` 이런 로직을 추가하여 검사 중인 파일이 있을 경우에만 버튼이 뜨도록 함.
+- currentStep analyzeStore에 저장
 
 
 ### Problem (문제)
