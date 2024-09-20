@@ -33,7 +33,7 @@
     - 보안 취약점 자동 검사 솔루션을 활용하여 개발 과정에서의 보안을 강화할 수 있음
     - 보안에 민감한 공공기관, 정부기관에서도 활용 가능
 ### 배포 URL
-- URL : 
+- URL : [플로디텍터](https://flaw-detector-team-yes-seven.vercel.app/)
 
 <br />
 
