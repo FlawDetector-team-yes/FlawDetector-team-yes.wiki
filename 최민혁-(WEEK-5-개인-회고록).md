@@ -16,3 +16,4 @@
 
 ### Try (시도)
 - google translation 사용한 번역 => 비용 발생으로 기각
+- 제공된 llm의 스크립트 변경 
